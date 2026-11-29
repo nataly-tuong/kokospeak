@@ -144,7 +144,7 @@ Subtitles follow measured processed-segment durations, rather than word-level al
 
 | Component                   | Technology                                                 |
 | --------------------------- | ---------------------------------------------------------- |
-| Interface                   | React, TypeScript, Tailwind CSS, Vite                      |
+| Interface                   | React, TypeScript, CSS, Vite                               |
 | Local backend               | Python, FastAPI, Uvicorn                                   |
 | Speech synthesis            | Kokoro 0.9.4 and Misaki                                    |
 | Audio processing            | NumPy, SoundFile, FFmpeg                                   |

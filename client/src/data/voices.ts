@@ -1,6 +1,5 @@
 import type { LanguageCode } from '../types/studio';
 
-// Copied from the existing Python catalog; synthesis logic is unchanged.
 export const languages: Record<LanguageCode, string> = {
   "a": "American English",
   "b": "British English",
