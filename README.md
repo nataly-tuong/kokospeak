@@ -6,7 +6,7 @@ A local text-to-speech application powered by the open-source Kokoro model. Writ
 
 ## Preview
 
-![KokoSpeak Thumbnail](https://github.com/user-attachments/assets/b38a9d08-274f-4280-88b8-a6c0e041a914)
+https://github.com/user-attachments/assets/bb7c800f-0433-4a9d-977f-9e064881cbec
 
 https://github.com/user-attachments/assets/d404b889-975e-4d2a-a451-1e12f1f087ba
 
